@@ -1,4 +1,4 @@
-This page documents implementation guidance for sites participating in the NOTE_NLP proposal proof of concept (POC).  See here for the details of the NOTE_NLP proposal.  
+This page documents implementation guidance for sites participating in the NOTE_NLP proposal proof of concept (POC).  See here for the details of the NOTE_NLP proposal(https://docs.google.com/document/d/1yjHFwYJN1Xz8QzrWN2uYPCLasmsZCDmF-bZKUNb_H7E/edit).  
  
 The purpose of the proposal is to give NLP-derived data an actionable home within the OHDSI ecosystem.  From the proposal: "The NOTE_NLP table is not integrated into Atlas or any of the OHDSI methods libraries.  Consequently, NLP-derived data deposited into the NOTE_NLP table cannot be integrated into OHDSI network studies without resorting to ad hoc workarounds. This proposal aims to create conventions to enable NLP-derived data to be more widely used within the OHDSI community."
 
