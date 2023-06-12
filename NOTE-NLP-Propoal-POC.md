@@ -32,8 +32,6 @@ The POC encompasses performing these steps at the participating sites.  Detailed
    * Restrict the kinds of notes to only surgical pathology notes.  Both inside and outside pathology notes.
    * NLP-derived data points from outside pathology reports should derive the date of original obtainment of the specimens.
 * Document and verify that your NLP pipeline adheres to the validation methodology for placing NLP-derived data within an OMOP CDM.  (TBD:[#7](../issues/7))
-https://github.com/OHDSI/NLPTools/issues/7
-https://github.com/OHDSI/NLPTools/issues/7
 * ETL the target variable NLP outputs into your OMOP instance's clinical event tables and NOTE_NLP table, adhering to NOTE_NLP proposal's newly added polymorphic foreign key enabling the NOTE_NLP table to point to entries/rows in any clinical event tables.
 * Run the cohort characterization SQL/package on your NLP-enriched OMOP instance.  (TBD:[#6](../issues/6))
 
