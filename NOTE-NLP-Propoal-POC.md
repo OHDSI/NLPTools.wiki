@@ -10,7 +10,7 @@ Brief overview of the NOTE_NLP proposal
 
 The proposal does not provide prescriptive guidance on the NLP stack to use at a site.  It simply outlines conventions a site should adhere to if they seek to deposit NLP-derived data in an OMOP instance.
 
-The OMOP CDM Working Group has given provisional approval of the NOTE_NLP proposal.   The final steps before final approval are
+The OMOP CDM Working Group has given provisional approval of the NOTE_NLP proposal.   The final steps before final approval are:
 
 * Generate the DDLs to support the proposed changes. (https://github.com/OHDSI/CommonDataModel/pull/576)
 * ETL some data into the new table/fields. 
