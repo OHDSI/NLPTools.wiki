@@ -4,12 +4,12 @@ A current limitation of the NLP_NOTE table (even including its version post-NOTE
 
 Some examples to highlight the challenge:
 
-* NOTE_NLP  to CONDITION_OCCURRENECE
- * Entry in the Condition domain in NOTE.note_nlp_concept_id routes to CONDITION_OCCURRENCE.condition_concept_id.
- * NOTE.person_id routes to CONDITION_OCCURRENCE.person_id.
- * CONDITION_OCCURRENCE.condition_type_concept_id hardcoded to the ‘NLP’ type concept.
- * But what about?
-   * CONDITION_OCCURRENCE.start_date
-   * CONDITION_OCCURRENCE.end_date
- * The current NOTE_NLP.nlp_date explicitly states that it is  ‘The date of the note processing.’  Not the date that the clinical event occurred to the patient.
+* NOTE_NLP to CONDITION_OCCURRENECE
+  * Entry in the Condition domain in NOTE.note_nlp_concept_id routes to CONDITION_OCCURRENCE.condition_concept_id.
+  * NOTE.person_id routes to CONDITION_OCCURRENCE.person_id.
+  * CONDITION_OCCURRENCE.condition_type_concept_id hardcoded to the ‘NLP’ type concept.
+  * But what about?
+    * CONDITION_OCCURRENCE.start_date
+    * CONDITION_OCCURRENCE.end_date
+  * The current NOTE_NLP.nlp_date explicitly states that it is  ‘The date of the note processing.’  Not the date that the clinical event occurred to the patient.
 
