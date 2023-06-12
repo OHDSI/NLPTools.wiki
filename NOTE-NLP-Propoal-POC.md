@@ -16,7 +16,7 @@ The OMOP CDM Working Group has given provisional approval of the NOTE_NLP propos
 * ETL some data into the new table/fields. 
 * Create an example cohort that utilizes the NOTE_NLP proposal proposed changes that clearly display how it can be used in a real study.
 
-The last two steps are the POC that this document outlines.  Here are the steps a site participating in the POC needs to take:
+The POC encompasses performing these steps at the participating sites.  Detailed POC steps:
 
 * Compile the NOTE_NLP supporting DDLs relevant to your site's OMOP instance.
 * Run your NLP stack on the POC target variables for Glioma brain tumor patients.
@@ -31,7 +31,7 @@ The last two steps are the POC that this document outlines.  Here are the steps 
    * Restrict the date range from '1/1/2010' to '1/1/2020' to allow histologies to be present within the data. 
    * Restrict the kinds of notes to only surgical pathology notes.  Both inside and outside pathology notes.
    * NLP-derived data points from outside pathology reports should derive the date of original obtainment of the specimens.
-
+* ETL the target variable NLP outputs into your OMOP instance's clinical event tables and NOTE_NLP table, adhering to NOTE_NLP proposal newly added polymorphic foreign key enabling the NOTE_NLP table to point to entries/rows in any clinical event tables.
   
   
 
