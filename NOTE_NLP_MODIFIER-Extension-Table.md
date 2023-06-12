@@ -39,25 +39,17 @@ Proposed solution:
 | note_nlp_modifier_concept_id       | BIGINT       | NULL     |
 | note_nlp_modifier_number           | NUMERIC      | NULL     |
 
-
 Some examples that highlight the solution the NOTE_NLP_MODIFIER provides:
 
 * NOTE_NLP to CONDITION_OCCURRENECE
-  * Entry in the Condition domain in NOTE.note_nlp_concept_id routes to CONDITION_OCCURRENCE.condition_concept_id.
-  * NOTE.person_id routes to CONDITION_OCCURRENCE.person_id.
-  * CONDITION_OCCURRENCE.condition_type_concept_id hardcoded to the ‘NLP’ type concept.
-  * But what about?
-    * CONDITION_OCCURRENCE.start_date
-    * CONDITION_OCCURRENCE.end_date
-  * The current NOTE_NLP.nlp_date explicitly states that it is  ‘The date of the note processing.’  Not the date that the clinical event occurred to the patient.
+  * Entry 1
+    * NOTE_NLP_MODIFIER.note_nlp_modifier_field_concept_id = 1147130 = 'condition_occurrence.condition_start_date'
+    * NOTE_NLP_MODIFIER.note_nlp_modifier_date = '1/1/2010'
+
 * NOTE_NLP to MEASUREMENT
-  * Entry in the Measurement domain in NOTE.note_nlp_concept_id routes to MEASUREMENT.measurement_concept_id.
-  * NOTE.person_id routes to MEASUREMENT.person_id.
-  * MEASUREMENT.measurement_type_concept_id hardcoded to the ‘NLP’ type concept.
-  * But what about?
-    * MEASUREMENT.measurment_date
-    * MEASUREMENT.value_as_number
-    * MEASUREMENT.value_as_concept_id
-    * MEASUREMENT.unit_concept_id
-
-
+    * Entry 1
+      * NOTE_NLP_MODIFIER.note_nlp_modifier_field_concept_id = 1147141 = 'measurement.measurement_date'
+      * NOTE_NLP_MODIFIER.note_nlp_modifier_date = '1/1/2010' 
+   * Entry 2
+      * NOTE_NLP_MODIFIER.note_nlp_modifier_field_concept_id = 1147145 = 'measurement.value_as_number'
+      * NOTE_NLP_MODIFIER.note_nlp_modifier_number = 1.2
