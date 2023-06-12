@@ -20,7 +20,7 @@ The last two steps are the POC that this document outlines.  Here are the steps 
 
 * Compile the NOTE_NLP supporting DDLs relevant to your site's OMOP instance.
 * Run your NLP stack on the POC target variables for Glioma brain tumor patients.
-  * [Target Variables](../blob/master/[LICENSE](https://github.com/OHDSI/NLPTools/blob/master/note_nlp_proposal/poc/brain/brain_target_variables.csv))
+  * [Target Variables](../blob/master/note_nlp_proposal/poc/brain/brain_target_variables.csv)
  with mappings to OMOP standard concepts.
     * ICDO3 site
     * ICDO3 histology
