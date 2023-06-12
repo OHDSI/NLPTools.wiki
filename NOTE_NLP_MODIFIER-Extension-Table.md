@@ -26,4 +26,17 @@ We need a solution that enables the separation of responsibilities between NLP p
   * NLP programmers deposit outputs into the NOTE_NLP table.
   * Data architects ETL the content of the NOTE_NLP table to the clinical event tables and update the polymorphic foreign key enabling the NOTE_NLP table to point to entries/rows in any clinical event tables.
 
+Proposed solution: 
+  * New extension table: NOTE_NLP_MODIFIER
+
+| name                               | data type    | NULL     |
+|------------------------------------|--------------|----------|
+| note_nlp_modifier_id               | BIGINT       | NOT NULL |
+| note_nlp_id                        | BIGINT       | NOT NULL |
+| note_nlp_modifier_field_concept_id | BIGINT       | NOT NULL |
+| note_nlp_modifier_date             | DATE         | NULL     |
+| note_nlp_modifier_string           | VARCHAR(250) | NULL     |
+| note_nlp_modifier_concept_id       | BIGINT       | NULL     |
+| note_nlp_modifier_number           | NUMERIC      | NULL     |
+
 
