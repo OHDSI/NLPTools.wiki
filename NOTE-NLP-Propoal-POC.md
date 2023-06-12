@@ -16,18 +16,21 @@ The OMOP CDM Working Group has given provisional approval of the NOTE_NLP propos
 * ETL some data into the new table/fields. 
 * Create an example cohort that utilizes the NOTE_NLP proposal proposed changes that clearly display how it can be used in a real study.
 
-The last two steps are the POC that this document is outlining.  Here are the steps a site participating in the POC needs to take:
+The last two steps are the POC that this document outlines.  Here are the steps a site participating in the POC needs to take:
 
 * Compile the NOTE_NLP supporting DDLs relevant to your site's OMOP instance.
 * Run your NLP stack on the POC target variables for Glioma brain tumor patients.
-  * Target Variables
+  * [Target Variables](../blob/master/[LICENSE](https://github.com/OHDSI/NLPTools/blob/master/note_nlp_proposal/poc/brain/brain_target_variables.csv))
+ with mappings to OMOP standard concepts.
     * ICDO3 site
     * ICDO3 histology
     * WHO Grade
   * Target variable constraints:
     * Use [2016 World Health Organization Classification of Tumors of the Central Nervous System](https://pubmed.ncbi.nlm.nih.gov/27157931/)
-    * [2021 WHO Classification of Tumors of the Central Nervous System](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8328013/) is not present within the OHDSI vocabulary.
-   * Restrict the date range to '1/1/2010' to '1/1/2020' to allow histologies be present within the data. 
+    * [2021 WHO Classification of Tumors of the Central Nervous System](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8328013/) is not 
+present within the OHDSI vocabulary.
+   * Restrict the date range from '1/1/2010' to '1/1/2020' to allow histologies to be present within the data. 
+   *
   
 
 
