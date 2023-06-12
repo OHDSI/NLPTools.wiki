@@ -23,7 +23,7 @@ Some examples that highlight the challenge:
     * MEASUREMENT.unit_concept_id
 
 We need a solution that enables the separation of responsibilities between NLP programmers and data architects.
-  * NLP programmers deposit outputs into the NOTE_NLP table
-  * Data architects ETL the content of the NOTE_NLP table to the clinical bent tables and update the polymorphic foreign key enabling the NOTE_NLP table to point to entries/rows in any clinical event tables.
+  * NLP programmers deposit outputs into the NOTE_NLP table.
+  * Data architects ETL the content of the NOTE_NLP table to the clinical event tables and update the polymorphic foreign key enabling the NOTE_NLP table to point to entries/rows in any clinical event tables.
 
 
