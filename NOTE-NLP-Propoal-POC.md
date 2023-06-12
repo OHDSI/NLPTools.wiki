@@ -24,5 +24,10 @@ The last two steps are the POC that this document is outlining.  Here are the st
     * ICDO3 site
     * ICDO3 histology
     * WHO Grade
+  * Target variable constraints:
+    * Use [2016 World Health Organization Classification of Tumors of the Central Nervous System](https://pubmed.ncbi.nlm.nih.gov/27157931/)
+    *  [ 2021 WHO Classification of Tumors of the Central Nervous System](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8328013/) is not present within the OHDSI vocabulary.
+
+
 
 
