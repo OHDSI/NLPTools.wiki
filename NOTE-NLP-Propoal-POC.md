@@ -33,7 +33,7 @@ The POC encompasses performing these steps at the participating sites.  Detailed
    * NLP-derived data points from outside pathology reports should derive the date of original obtainment of the specimens.
 * Document and verify that your NLP pipeline adheres to the validation methodology for placing NLP-derived data within an OMOP CDM.  (TBD:[#7](../issues/7))
 * ETL the target variable NLP outputs into your OMOP instance's clinical event tables and NOTE_NLP table, adhering to NOTE_NLP proposal's newly added polymorphic foreign key enabling the NOTE_NLP table to point to entries/rows in any clinical event tables.
-  * Optinally use the NOTE_NLP_MODIFIER extension table and new generic ETL solution to move data from NOTE_NLP/NOTE_NLP_MODIFIER to clinical event tables.  See [NOTE_NLP_MODIFIER](NOTE_NLP_MODIFIER Extension Table): 
+  * Optinally use the NOTE_NLP_MODIFIER extension table and new generic ETL solution to move data from NOTE_NLP/NOTE_NLP_MODIFIER to clinical event tables.  See [NOTE_NLP_MODIFIER](wiki/NOTE_NLP_MODIFIER Extension Table). 
 * Run the cohort characterization SQL/package on your NLP-enriched OMOP instance.  (TBD:[#6](../issues/6))
 
 
