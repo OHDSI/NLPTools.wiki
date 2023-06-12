@@ -5,13 +5,15 @@ The purpose of the proposal is to give NLP-derived data an actionable home withi
 Brief overview of the NOTE_NLP proposal
 
 * Add a convention to deposit NLP-derived events in the appropriate clinical event table and set the type_concept_id field = ‘NLP’ type concept.
-* Add a polymorphic foreign key enabling the NOTE_NLP table to point to entries/rows in any clinical event table (similar to MEASUREMENT, COST and FACT_RELATIONSHIP and EPISODE_EVENT).
+* Add a polymorphic foreign key enabling the NOTE_NLP table to point to entries/rows in any clinical event table (similar to MEASUREMENT, COST and FACT_RELATIONSHIP).
 * Remove the “offset” field and replace it with two integer fields - offset_start and offset_end.
 
 The proposal does not provide prescriptive guidance on the NLP stack to use at a site.  It simply outlines conventions a site should adhere to if they seek to deposit NLP-derived data in an OMOP instance.
 
 The OMOP CDM Working Group has given provisional approval of the NOTE_NLP proposal.   The final steps before final approval are
 
-* Generate the DDLs to support the proposed changes
+* Generate the DDLs to support the proposed changes. (https://github.com/OHDSI/CommonDataModel/pull/576)
 * ETL some data into the new table/fields. 
 * Create an example cohort that utilizes the NOTE_NLP proposal proposed changes that clearly display how it can be used in a real study.
+
+The last two steps are the POC that this document is outlining.
