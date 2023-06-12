@@ -27,8 +27,7 @@ The last two steps are the POC that this document outlines.  Here are the steps 
     * WHO Grade
   * Target variable constraints:
     * Use [2016 World Health Organization Classification of Tumors of the Central Nervous System](https://pubmed.ncbi.nlm.nih.gov/27157931/)
-    * [2021 WHO Classification of Tumors of the Central Nervous System](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8328013/) is not 
-present within the OHDSI vocabulary.
+    * Not using [2021 WHO Classification of Tumors of the Central Nervous System](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8328013/) because it isis not present within the OHDSI vocabulary.
    * Restrict the date range from '1/1/2010' to '1/1/2020' to allow histologies to be present within the data. 
    * Restrict the kinds of notes to only surgical pathology notes.  Both inside and outside pathology notes.
    * NLP-derived data points from outside pathology reports should derive the date of original obtainment of the specimens.
