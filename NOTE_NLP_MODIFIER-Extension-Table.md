@@ -2,8 +2,7 @@
 
 A current limitation of the NLP_NOTE table (even including its version post-NOTE_NLP proposal) is that it does not contain enough data to support the transfer from itself to the clinical event tables.  An ETLer will rewuire access to the full data model of local NLP pipeline in order to move data from NOTE_NLP to clinical event tables: PROCEDURE_OCCURRENCE, DRUG_EXPOSRE, CONDITION_OCCURRENCE, and MEASUREMENT.
 
-Some examples:
-
+Some examples to highlight the challenge:
 
 * NOTE_NLP  to CONDITION_OCCURRENECE
  * Entry in the Condition domain in NOTE.note_nlp_concept_id routes to CONDITION_OCCURRENCE.condition_concept_id.
