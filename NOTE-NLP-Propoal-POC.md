@@ -16,4 +16,9 @@ The OMOP CDM Working Group has given provisional approval of the NOTE_NLP propos
 * ETL some data into the new table/fields. 
 * Create an example cohort that utilizes the NOTE_NLP proposal proposed changes that clearly display how it can be used in a real study.
 
-The last two steps are the POC that this document is outlining.
+The last two steps are the POC that this document is outlining.  Here are the steps a site participating in the POC needs to take:
+
+* Compile the NOTE_NLP supporting DDLs relevant to your site's OMOP instance.
+* Run your NLP stack on the target variables.
+  * The POC target variables that we have chosen are ICDO3 site, ICDO3 histology, and WHO Grade for Glioma brain tumor patients.
+
