@@ -6,7 +6,7 @@ The purpose of the NOTE_NLP proposal is to give NLP-derived data an actionable h
 
 # NOTE_NLP_MODIFIER Extension
 
-A current limitation of the NLP_NOTE table (even including its version post-NOTE_NLP proposal) is that it does not contain enough data to support the transfer from itself to the clinical event tables.  An ETLer will require access to the full data model of the local NLP pipeline in order to move data from NOTE_NLP to clinical event tables e.g., PROCEDURE_OCCURRENCE, DRUG_EXPOSURE, CONDITION_OCCURRENCE, and MEASUREMENT.
+A current limitation of the NLP_NOTE table (even including its version after NOTE_NLP proposal) is that it does not contain enough data to support the transfer from itself to the clinical event tables.  An ETLer will require access to the full data model of the local NLP pipeline in order to move data from NOTE_NLP to clinical event tables e.g., PROCEDURE_OCCURRENCE, DRUG_EXPOSURE, CONDITION_OCCURRENCE, and MEASUREMENT.
 
 ## Challenges
 
