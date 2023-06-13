@@ -16,7 +16,7 @@ The OMOP CDM Working Group has given provisional approval of the NOTE_NLP propos
 * ETL some data into the new table/fields. 
 * Create an example cohort that utilizes the NOTE_NLP proposal proposed changes that clearly display how it can be used in a real study.
 
-The POC encompasses performing these steps at the participating sites.  Detailed POC steps:
+The POC encompasses performing these steps at the participating sites:
 
 * Compile the NOTE_NLP supporting DDLs relevant to your site's OMOP instance.
 * Run your NLP stack on the POC target variables for Glioma brain tumor patients.
