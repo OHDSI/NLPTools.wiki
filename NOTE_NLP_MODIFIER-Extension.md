@@ -10,7 +10,7 @@ A current limitation of the NLP_NOTE table (even including its version post-NOTE
 
 ## Challenges
 
-Some examples that highlight the challenge:
+Some examples that highlight the challenges:
 
 * NOTE_NLP to CONDITION_OCCURRENECE
   * Entry in the Condition domain in NOTE.note_nlp_concept_id routes to CONDITION_OCCURRENCE.condition_concept_id.
@@ -19,7 +19,7 @@ Some examples that highlight the challenge:
   * But what about?
     * CONDITION_OCCURRENCE.start_date
     * CONDITION_OCCURRENCE.end_date
-  * The current NOTE_NLP.nlp_date explicitly states that it is  ‘The date of the note processing.’  Not the date that the clinical event occurred to the patient.
+  * The current NOTE_NLP.nlp_date explicitly states that it is ‘The date of the note processing.’  Not the date that the clinical event occurred to the patient.
 * NOTE_NLP to MEASUREMENT
   * Entry in the Measurement domain in NOTE.note_nlp_concept_id routes to MEASUREMENT.measurement_concept_id.
   * NOTE.person_id routes to MEASUREMENT.person_id.
@@ -52,6 +52,8 @@ NOTE_NLP_MODIFIER
 
 
 ## Challenges Solved
+
+The NLP programmer adds modifying rows in NOTE_NLP_MODIFIER that fill out the details not present in NOTE_NLP.  This enables full translation from NOTE, NOTE_NLP, and NOTE_NLP_MODIFER into the OMOP clinical event table.s
 
 * NOTE_NLP to CONDITION_OCCURRENECE
   * Entry 1
