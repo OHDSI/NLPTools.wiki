@@ -2,7 +2,9 @@ This page documents a proposal to add an extension table to hang off the NOTE_NL
 
 # NOTE_NLP Proposal Overview
 
-The purpose of the NOTE_NLP proposal is to give NLP-derived data an actionable home within the OHDSI ecosystem.  See here for the details of the [NOTE_NLP proposal](https://docs.google.com/document/d/1yjHFwYJN1Xz8QzrWN2uYPCLasmsZCDmF-bZKUNb_H7E/edit).  The NOTE_NLP table is not integrated into Atlas or any of the OHDSI methods libraries.  Consequently, NLP-derived data deposited into NOTE_NLP cannot be integrated into OHDSI network studies without resorting to ad hoc workarounds. This proposal aims to create conventions to enable NLP-derived data to be more widely used within the OHDSI community.
+The purpose of the NOTE_NLP proposal is to give NLP-derived data an actionable home within the OHDSI ecosystem.  See here for the details of the [NOTE_NLP proposal](https://docs.google.com/document/d/1yjHFwYJN1Xz8QzrWN2uYPCLasmsZCDmF-bZKUNb_H7E/edit).  The NOTE_NLP table is not integrated into Atlas or any of the OHDSI methods libraries.  Consequently, NLP-derived data deposited into NOTE_NLP cannot be integrated into OHDSI network studies without ad hoc workarounds. This proposal aims to create conventions to enable NLP-derived data to be more widely used within the OHDSI community.
+
+# NOTE_NLP_MODIFIER Extension
 
 A current limitation of the NLP_NOTE table (even including its version post-NOTE_NLP proposal) is that it does not contain enough data to support the transfer from itself to the clinical event tables.  An ETLer will require access to the full data model of the local NLP pipeline in order to move data from NOTE_NLP to clinical event tables e.g., PROCEDURE_OCCURRENCE, DRUG_EXPOSURE, CONDITION_OCCURRENCE, and MEASUREMENT.
 
