@@ -8,6 +8,8 @@ The purpose of the NOTE_NLP proposal is to give NLP-derived data an actionable h
 
 A current limitation of the NLP_NOTE table (even including its version post-NOTE_NLP proposal) is that it does not contain enough data to support the transfer from itself to the clinical event tables.  An ETLer will require access to the full data model of the local NLP pipeline in order to move data from NOTE_NLP to clinical event tables e.g., PROCEDURE_OCCURRENCE, DRUG_EXPOSURE, CONDITION_OCCURRENCE, and MEASUREMENT.
 
+## Challenges
+
 Some examples that highlight the challenge:
 
 * NOTE_NLP to CONDITION_OCCURRENECE
@@ -32,8 +34,11 @@ We need a solution that enables the separation of responsibilities between NLP p
   * NLP programmers deposit outputs into the NOTE_NLP table.
   * Data architects ETL the content of the NOTE_NLP table to the clinical event tables and update the polymorphic foreign key enabling the NOTE_NLP table to point to entries/rows in any clinical event tables.
 
-Proposed solution: 
-  * New extension table: NOTE_NLP_MODIFIER
+## NOTE_NLP_MODIFIER
+ 
+To solve the above challenges, add a new extension table NOTE_NLP_MODIFIER that hangs off of NOTE_NLP.
+
+NOTE_NLP_MODIFIER
 
 | name                               | data type    | NULL     |
 |------------------------------------|--------------|----------|
@@ -45,7 +50,8 @@ Proposed solution:
 | note_nlp_modifier_concept_id       | BIGINT       | NULL     |
 | note_nlp_modifier_number           | NUMERIC      | NULL     |
 
-Some examples that highlight the solution the NOTE_NLP_MODIFIER provides:
+
+## Challenges Solved
 
 * NOTE_NLP to CONDITION_OCCURRENECE
   * Entry 1
