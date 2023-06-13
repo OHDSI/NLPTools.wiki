@@ -1,8 +1,12 @@
-This page documents implementation guidance for sites participating in the NOTE_NLP proposal proof of concept (POC).  See here for the details of the [NOTE_NLP proposal](https://docs.google.com/document/d/1yjHFwYJN1Xz8QzrWN2uYPCLasmsZCDmF-bZKUNb_H7E/edit)  
- 
-The purpose of the proposal is to give NLP-derived data an actionable home within the OHDSI ecosystem.  From the proposal: "The NOTE_NLP table is not integrated into Atlas or any of the OHDSI methods libraries.  Consequently, NLP-derived data deposited into the NOTE_NLP table cannot be integrated into OHDSI network studies without resorting to ad hoc workarounds. This proposal aims to create conventions to enable NLP-derived data to be more widely used within the OHDSI community."
+This page documents implementation guidance for sites participating in the NOTE_NLP proposal proof of concept (POC).
 
-Brief overview of the NOTE_NLP proposal:
+# NOTE_NLP Proposal Overview
+
+See here for the details of the [NOTE_NLP proposal](https://docs.google.com/document/d/1yjHFwYJN1Xz8QzrWN2uYPCLasmsZCDmF-bZKUNb_H7E/edit)  
+ 
+The proposal aims to give NLP-derived data an actionable home within the OHDSI ecosystem.  From the proposal: "The NOTE_NLP table is not integrated into Atlas or any of the OHDSI methods libraries.  Consequently, NLP-derived data deposited into the NOTE_NLP table cannot be integrated into OHDSI network studies without ad hoc workarounds. This proposal aims to create conventions to enable NLP-derived data to be more widely used within the OHDSI community."
+
+Summary of the NOTE_NLP proposal:
 
 * Add a convention to deposit NLP-derived events in the appropriate clinical event table and set the type_concept_id field = ‘NLP’ type concept.
 * Add a polymorphic foreign key enabling the NOTE_NLP table to point to entries/rows in any clinical event table (similar to MEASUREMENT, COST and FACT_RELATIONSHIP).
@@ -16,7 +20,9 @@ The OMOP CDM Working Group has given provisional approval of the NOTE_NLP propos
 * ETL some data into the new table/fields. 
 * Create an example cohort that utilizes the NOTE_NLP proposal proposed changes that clearly display how it can be used in a real study.
 
-The POC encompasses performing these steps at the participating sites:
+# NOTE_NLP Proposal POC Steps
+
+The POC encompasses performing following steps at participating sites:
 
 * Compile the NOTE_NLP supporting DDLs relevant to your site's OMOP instance.
 * Run your NLP stack on the POC target variables for Glioma brain tumor patients.
