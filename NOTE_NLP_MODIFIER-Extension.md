@@ -1,4 +1,4 @@
-This page documents a proposal to add an extensions table to hang off the NOTE_NLP table to enable the full translation of NLP-derived data into the OMOP clinical event tables.
+This page documents a proposal to add an extension table to hang off the NOTE_NLP table to enable the full translation of NLP-derived data into the OMOP clinical event tables.
 
 # NOTE_NLP Proposal Overview
 
