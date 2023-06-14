@@ -53,7 +53,7 @@ NOTE_NLP_MODIFIER
 
 ## Challenges Solved
 
-The NLP programmer adds modifying rows in NOTE_NLP_MODIFIER that fill out the details not present in NOTE_NLP.  This enables full translation from NOTE, NOTE_NLP, and NOTE_NLP_MODIFER into the OMOP clinical event table.s
+The NLP programmer adds modifying rows in NOTE_NLP_MODIFIER that fill out the details not present in NOTE_NLP.  This enables full translation from NOTE, NOTE_NLP, and NOTE_NLP_MODIFER into the OMOP clinical event tables.
 
 * NOTE_NLP to CONDITION_OCCURRENECE
   * Entry 1
