@@ -19,3 +19,5 @@ To that end, the NLP Working Group has drafted guidance on evaluating NLP implem
   - If screening has included efforts to compare and contrast different cohort characteristics, or cohort diagnostics have been conducted via packages such as those found in [HADES Cohort construction and evaluation](https://ohdsi.github.io/Hades/packages.html#_Cohort_construction_and_evaluation_), provide a permalink or some mechanism for long-term evaluation of those screening procedures used.
 - Details regarding the unique structure of your environment in crafting the cohorts.
   - This may include utilization of your metadata table, with documentation of unique data characteristics that might impact this cohort, or across your data as a whole. For example, your healthcare system may have absorbed a new hospital with a well populated oncology program, leading to a significant influx of cancer patients available in a particular year, but limited pathology notes available for NLP prior to that date.
+
+## (UNDER CONSTRUCTION)
