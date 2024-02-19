@@ -27,9 +27,9 @@ To further advance the assessment of cross-site contributions of NLP derived dat
 
 ## Categories
 
-An overall score is provided, and then broken down into sub-scores for the following categories:
+An overall score is provided, and then broken down into sub-scores summarizing across categories. Weighting toward an overall score occurs both at the level of category as well as at the level of individual items contributing to the category score. Each weighting reflects the NLP working groups assessed importance of the individual items.
 
-**Total points available:** *100*
+### Overall Score (100 pts)
 
 - **Background measurement/evaluation study conducted prior to deployment** (*25 points*)
   - References and background information regarding where and how the original model was evaluated.
