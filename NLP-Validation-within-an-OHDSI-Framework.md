@@ -22,7 +22,11 @@ To further advance the assessment of cross-site contributions of NLP derived dat
 
 *Again, the scoring system is designed to be used as a quick reference for the quality of reporting, and is not intended to be used as a comprehensive evaluation of the NLP model itself.*
 
-# Score Distribution
+# Scoring Distribution
+**Important Note on Scoring System:** While we are excited to share this preliminary scoring system, we emphasize that *the scoring system is not yet ready for use in production*. We encourage the community to provide feedback on the scoring system, and to consider the scoring system as a work in progress.
+
+## Categories
+
 An overall score is provided, and then broken down into sub-scores for the following categories:
 
 **Total points available:** *100*
@@ -37,8 +41,6 @@ An overall score is provided, and then broken down into sub-scores for the follo
   - Essential for replication, understanding method limitations, and evaluating model performance.
 - **NLP evaluation and refinement within the local context** (*15 points*)
   - Ongoing evaluation and refinement of the NLP system post-deployment.
-
-**Important Note on Scoring System:** While we are excited to share this preliminary scoring system, we emphasize that *the scoring system is not yet ready for use in production*. We encourage the community to provide feedback on the scoring system, and to consider the scoring system as a work in progress.
 
 ### Background Measurement/Evaluation Study (25 pts)
 - Conduct a measurement or evaluation study of the NLP model deployed locally
